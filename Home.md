@@ -5,7 +5,7 @@ The following pages cover various aspects of the Health Check script:
 * [[System Requirements|System-Requirements]] - What is required to run this script.
 * [[Installation]] - Covers the installation of the script.
 * [[Configuration File|Configuration-File]] - Complete listing of options available in the configuration file.
-* [[CLI Usage||CLI-Usage]] - Examples of using the Perl script on the commandline for debugging and more.
+* [[CLI Usage|CLI-Usage]] - Examples of using the Perl script on the commandline for debugging and more.
 
 # What is this?
 
