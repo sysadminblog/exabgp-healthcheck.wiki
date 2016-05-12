@@ -25,4 +25,4 @@ libswitch-perl
 liblog-dispatch-filerotate-perl
 libarray-utils-perl
 ```
-NOTE: The libarray-utils-perl package is not available on jessie yet - but it is in backports. Make sure you have the backports mirror setup.
+NOTE: The libarray-utils-perl package is not available available in the default repositories for Debian Jessie yet - but it is in backports. Make sure you have the backports mirror setup.
