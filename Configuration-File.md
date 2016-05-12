@@ -76,7 +76,7 @@ ip=10.1.1.1/32
 # disable the service easily - simple touch the file and the routes will be
 # withdrawn. Once you are done, remove the file and the service will start
 # being checked again.
-disable=/etc/exabgp/healthcheck_dnscachev4.disable
+disable=/etc/exabgp/healthcheck_servicename.disable
 ```
 
 # Examples
