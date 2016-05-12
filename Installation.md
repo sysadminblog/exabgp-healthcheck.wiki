@@ -49,7 +49,6 @@ The script will also require write access to the directory where the logs will b
 Run the `healthcheck.pl` script with the validate option to validate the configuration file - if anything is missing it will let you know:
 ```
 root@server:~# /etc/exabgp/healthcheck.pl -c validate
-Validating global configuration: Valid
 Validating configuration for check service1: Valid
 Validating configuration for check service2: Valid
 ```

@@ -52,11 +52,9 @@ To validate the `healthcheck.pl` configuration file, call the script with `-c va
 
 ```
 root@server:~# /etc/exabgp/healthcheck.pl -c validate
-Validating global configuration: Valid
 Validating configuration for check service1: Valid
 Validating configuration for check service2: Valid
 root@server:~# /etc/exabgp/healthcheck.pl -c validate -n service1
-Validating global configuration: Valid
 Validating configuration for check service1: Valid
 root@server:~#
 ```
