@@ -41,4 +41,3 @@ If you are using this in production I would love to hear about it and add it to 
 
   [ExaBGP]: <https://github.com/Exa-Networks/exabgp>
   [my blog post]: <https://sysadminblog.net/2016/04/exabgp-bgp-routing-health-checks/>
-  [contact me on GitHub]: 
