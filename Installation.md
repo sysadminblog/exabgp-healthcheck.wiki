@@ -35,6 +35,15 @@ The configuration file is an ini style configuration, it must contain at least t
 
 For a complete overview on the configuration options as well as samples of the configuration see the [[Configuration File|Configuration-File]] page.
 
+## Create Directories
+
+By default the script requires write access to these directories:
+* /var/healthcheck - The status for services will be written to files in this directory
+
+To change the `/var/healthcheck` directory to a different location, edit `healthcheck.pl` and change the value of `$healthdir`.
+
+The script will also require write access to the directory where the logs will be stored. The log file path is set per service (or globally), so ensure that it can be written to.
+
 ## Validate configuration
 
 Run the `healthcheck.pl` script with the validate option to validate the configuration file - if anything is missing it will let you know:
