@@ -4,6 +4,8 @@ The configuration file is an ini style plain text file. There must be at least t
 
 The settings in the `[global]` section can also be specified per service - if you have 10 checks and the `[global]` section contains the line `metric=10` all routes will be advertised with a MED of 10. If in one of the services you add `metric=20` that specific service will be advertised with a higher metric than the others.
 
+Note that any changes made to the configuration file will automatically be applied once it has been saved - you do not need to reload/restart any services, it is all automatic. When you make a change to the config it is validated first, if the validation does not pass it will not be reloaded.
+
 # Configuration Options
 
 ## Global Options
